@@ -12,3 +12,7 @@ deb/usr
 *.prof
 *.db*
 *.log
+.DS_Store
+.direnv
+ios/gomuks/gomuks.xcodeproj/project.xcworkspace/xcuserdata
+ios/gomuks/gomuks.xcodeproj/xcuserdata

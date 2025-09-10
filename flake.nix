@@ -22,18 +22,24 @@
               go-task
               go-tools
               gotools
-              gst_all_1.gstreamer
-              gst_all_1.gst-plugins-base
-              gst_all_1.gst-plugins-good
-              gst_all_1.gst-plugins-bad
-              gst_all_1.gst-plugins-ugly
-              gst_all_1.gst-libav
-              gst_all_1.gst-vaapi
-              libsoup_2_4
+
+			  wails
+			  golangci-lint
+			  golangci-lint-langserver
+			  gopls
+
+              # gst_all_1.gstreamer
+              # gst_all_1.gst-plugins-base
+              # gst_all_1.gst-plugins-good
+              # gst_all_1.gst-plugins-bad
+              # gst_all_1.gst-plugins-ugly
+              # gst_all_1.gst-libav
+              # gst_all_1.gst-vaapi
+              # libsoup_2_4
               olm
               pkg-config
               pre-commit
-              webkitgtk_4_1
+              # webkitgtk_4_1
             ];
           };
         };
